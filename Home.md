@@ -42,6 +42,8 @@ Before an experiment it is recommended to print this list and tick off the diffe
     * Bolts for attaching the external assembly at the front and the back
     * Bolts for attaching the four control surfaces
     * Dead end connectors for unused waterproof connectors on the pressure hull
+    * External magnets for switching the vehicle and actuators on
+    * Waterproof tape for attaching the magnets
     * Charged Delphin2 Laptop, charged replacement battery
     * Towel
     * Video recording device
@@ -69,6 +71,9 @@ TODO: Add detailed information on the brands we use, what properties are importa
 * Other consumption materials (rarely need replacing)
     * Cable ties
     * Wires
+    * Waterproof tape used for attaching the magnets (TODO: is there a better description for that type of tape?)
+    * Epoxy glue
+    * Waterproofing rubber tape (TODO: is there a better description for the black rubbery tape?)
 * Replacement components for Delphin2
     * Magnets for switching Delphin2 on and off
     * Control surface assemblies
