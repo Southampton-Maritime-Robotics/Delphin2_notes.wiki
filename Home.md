@@ -70,10 +70,11 @@ TODO: Add detailed information on the brands we use, what properties are importa
     * Lubricant spray for waterproof connectors
 * Other consumption materials (rarely need replacing)
     * Cable ties
+    * Velcro cable ties (waterproof but removable, can be shaped)
     * Wires
     * Waterproof tape used for attaching the magnets (TODO: is there a better description for that type of tape?)
     * Epoxy glue
-    * Waterproofing rubber tape (TODO: is there a better description for the black rubbery tape?)
+    * Self amalgamating tape for waterproofing wires
 * Replacement components for Delphin2
     * Magnets for switching Delphin2 on and off
     * Control surface assemblies
