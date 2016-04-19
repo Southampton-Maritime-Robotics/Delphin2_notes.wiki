@@ -70,7 +70,7 @@ TODO: Add detailed information on the brands we use, what properties are importa
     * Lubricant spray for waterproof connectors
 * Other consumption materials (rarely need replacing)
     * Cable ties
-    * Velcro cable ties (waterproof but removable, can be shaped)
+    * Velcro cable ties (waterproof but removable, can be shaped; e.g. RS stock no. 333-9812 Hook and Look reel)
     * Wires
     * Bumblebee tape: Hazard warning tape, e.g. RS stock no. 711-974 (used for attaching the magnets)
     * Epoxy glue
