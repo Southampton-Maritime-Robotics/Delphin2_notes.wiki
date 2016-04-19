@@ -72,7 +72,7 @@ TODO: Add detailed information on the brands we use, what properties are importa
     * Cable ties
     * Velcro cable ties (waterproof but removable, can be shaped)
     * Wires
-    * Waterproof tape used for attaching the magnets (TODO: is there a better description for that type of tape?)
+    * Bumblebee tape: Hazard warning tape, e.g. RS stock no. 711-974 (used for attaching the magnets)
     * Epoxy glue
     * Self amalgamating tape for waterproofing wires
 * Replacement components for Delphin2
