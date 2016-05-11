@@ -22,10 +22,12 @@ Before an experiment it is recommended to print this list and tick off the diffe
     * Close the front of the pressure vessel, add lubricant to the o-ring there
     * Tighten the bolts at the front of the vessel by one rotation, going diagonal to the next bolt as often as possible. This is to ensure even pressure on the o-ring. Continue until bolts are firmly screwed in.
     * Repeat the same for the back of the pressure vessel
+
     always:
     * Run dry land test
     * Charge the batteries
     * Apply lubricant spray to waterproof connectors
+    * Check dummy connectors for all unused connectors are packed
 
 * Transport
     Materials:
@@ -50,10 +52,14 @@ Before an experiment it is recommended to print this list and tick off the diffe
 
     Delphin2 Assembly:
     * Place bottom half of the Delphin2 hull on the small trolley
-    * Place pressure vessel in the bottom half of the Delphin2 hull, attach to hull
+    * Place pressure vessel in the bottom half of the Delphin2 hull, attach to hull with bolts
     * Place front and back external assembly in the pressure hull
     * Attach metal parts for the control surfaces
-    * Attach front and back assembly with the large bolt (only three bolts used at the back, not all 4 holes can be accessed)
+    * Attach front and back assembly with the large bolt (only three bolts used at the back, not all 4 holes can be 
+accessed)
+    * Attach all connectors
+    * Attach dummy connectors
+    * Place top half of Delphin2 hull, attach with bolts (shorter bolts for the front and back connections, longer bolts for the middle section
 
 ## Lake Experiment
 * Additional materials recommended for outside tests
@@ -63,7 +69,6 @@ Before an experiment it is recommended to print this list and tick off the diffe
 
 ## Lab Content Review
 Once every year, the materials available in the Delphin2 lab need checking, especially those that only have a limited use-by date.
-TODO: Add detailed information on the brands we use, what properties are important.
 
 * Materials with limited use-by date
     * Lubricant gel for O-rings
