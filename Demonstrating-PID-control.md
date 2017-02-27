@@ -9,3 +9,18 @@ The depth PID control is demonstrated with the I term removed, showing that ther
 ### Post Processing
 An ipython notebook is made available to the students, which they can use with the rosbags recorded during the experiment to visualize the results.
 
+### At the day
+ca. 1 hr for one round of demonstration
+
+#### Towing tank safety
+#### Delphin2 safety
+ * Sensitive control surfaces
+ * Backseat driver monitors sensor data
+ * Positive buoyancy for re-surfacing
+
+#### Interaction with students
+ * copy current rosbag to keep for students (most recent bag is on delphin2 saved as ~/.ros/demonstrating.bag )
+ * plot heading PD with rqt live, depth with ipython notebook
+ * write results on blackboard
+ * clear rotation whose turn it is to write on blackboard helps with involving students
+ * ask students to make prediction what current values will do by letting them show by hand what they think will happen: more/less/same [settling time, oscillation, ...] to improve interaction
