@@ -40,3 +40,10 @@ This names the screen, it can now be re-connected to via `screen -x roslog`
 
 ###### `-L`
 Actual logging. the logfile will land in the folder where the screen was first opened.
+
+## shell output logging on the operator laptop
+This logging also tries to catch the shell output on delphin2, however with a different purpose:
+Usually the shell logging on Delphin2 is just fine, but should delphin2 not return within the estimated time, it can be very useful to have a detailed look at the outputs from delphin that were captured before diving, e.g. to check if any odd error messages passed by unnoticed, or if the correct launch script was run.
+Since it logs the same shell that later connects to delphin2, it is not advisable to use `screen -L` here as well - depending on the operator familiarity with screen, it can get very confusing which screen is being disconnected at times. Instead, a separate logger is used:
+ * `script logfilename`
+is run to start a logged shell, before connecting to delphin2 via SSH or MOSH in that shell. Just like any shell, at the end of work it can be closed via ctrl+d at the end of the work time. Logs can be read the same way as the `screen -L` logs.
