@@ -21,3 +21,22 @@ Currently, rosbag is started separately from the main launch file, in a bash scr
 ###### `-o ${logpath}${fileprefix}`
  * save to the location given by the variables logpath and fileprefix
  * since the option is `-o` (not `-O`), rosbag will automatically add the current date/time in the filename
+
+## cpu load logging 
+ * this repository contains the `log-load.sh` bash script for logging the cpu load
+ * on delphin, an executable copy of this script lies in the `~/useful-scripts` folder
+ * at the start of the day, the folder is checked for old logs. Since new data is appended at the bottom, old logs are best renamed or deleted before starting a new test day
+ * open a new screen (eg. `screen -s cpulog`), and run the shell script in there, to keep logging the entire day (`sh log-load.sh`)
+ * the script doesn't generate any visible output, so it is completely normal that nothing happens
+ * remember to re-start the logger, if delphin2 was re-booted
+ * the final log files `cpu.log` and `memory.log` are copied over at the end of the day, scripts for plotting them are available
+
+
+## shell output logging on delphin2
+ * `screen -s roslog -L`
+ * on delphin2, everything is best run within a screen anyways, so it can be re-connected to after the vehicle re-surfaces
+###### `-s roslog`
+This names the screen, it can now be re-connected to via `screen -x roslog`
+
+###### `-L`
+Actual logging. the logfile will land in the folder where the screen was first opened.
